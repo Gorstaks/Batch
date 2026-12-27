@@ -1,8 +1,8 @@
-# Batch
+# Windows batch scripts
 
-A collection of standalone Windows `.cmd` and `.bat` scripts for hardening, cleanup, network repair and system tweaks. Each script is independent.
+Pick one script from the [script list](#scripts) and read it before running it. These are separate administration tools. Running the whole folder would combine unrelated changes to boot settings, networking, accounts and system files.
 
-> **Warning:** these scripts change system settings, services, registry permissions and system files, and some delete files or accounts. Read a script before you run it. Test on a virtual machine or a machine with a restore point first. Most of them are not reversible by a matching script.
+**Some operations delete files or accounts.** Many scripts request administrator access and have no matching undo script. Test with disposable data and keep a way to restore the machine.
 
 ## Requirements
 
@@ -46,3 +46,9 @@ Hardening.cmd
 ## Author
 
 Gorstak
+
+## Legal disclaimer
+
+Read each script before running it, especially as administrator. Cleanup can delete files and hardening can break sign-in, networking or applications. Test on a spare system and keep a backup.
+
+This project is provided as is. To the extent permitted by law, the authors and contributors disclaim warranties and liability for harm arising from its use. This notice does not change any applicable license or limit rights that the law protects.
